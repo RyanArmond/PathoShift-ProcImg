@@ -1,0 +1,14 @@
+# Ambientes Virtuais do Python
+.venv/
+venv/
+env/
+
+# Ficheiros de Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Dados locais e pesos de modelos (evita sobrecarregar o repositório com imagens médicas gigapixel)
+data_sample/
+processed_output/
+models_dir/

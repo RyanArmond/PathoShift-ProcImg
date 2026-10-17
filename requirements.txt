@@ -1,0 +1,8 @@
+# PathoShift - Dependências da Entrega 1 (Processamento de Tiles Histopatológicos)
+torch==2.14.1+cpu
+torchvision==0.29.1+cpu
+scikit-learn==1.9.1
+scikit-image==0.26.0
+scipy==1.18.1
+pillow==12.3.0
+numpy==2.5.2
