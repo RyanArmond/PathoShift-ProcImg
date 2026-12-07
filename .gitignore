@@ -1,14 +1,18 @@
-# Ambientes Virtuais do Python
-.venv/
-venv/
-env/
+# Dataset e kit oficial (não versionar imagens)
+PathoShift-CRC-images/
+PathoShift-CRC-kit/
 
-# Ficheiros de Cache do Python
+# Pacote ZIP de submissão e artefatos temporários
+submissao_pathoshift_crc.zip
+outputs/aux/
+outputs/predictions_validation.csv
+outputs/predictions_robustness.csv
+outputs/*.joblib
+relatorio/relatorio_pathoshift.html
+relatorio/relatorio_pathoshift.pdf
+
+# Python e ambientes virtuais
 __pycache__/
 *.pyc
-*.pyo
-
-# Dados locais e pesos de modelos (evita sobrecarregar o repositório com imagens médicas gigapixel)
-data_sample/
-processed_output/
-models_dir/
+.venv/
+venv/

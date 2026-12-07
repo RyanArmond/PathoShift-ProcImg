@@ -1,0 +1,105 @@
+{
+  "train_total": 9000,
+  "val_total": 2250,
+  "rob_total": 2250,
+  "train_by_class": {
+    "ADI": 1000,
+    "BACK": 1000,
+    "DEB": 1000,
+    "LYM": 1000,
+    "MUC": 1000,
+    "MUS": 1000,
+    "NORM": 1000,
+    "STR": 1000,
+    "TUM": 1000
+  },
+  "val_by_class": {
+    "ADI": 250,
+    "BACK": 250,
+    "DEB": 250,
+    "LYM": 250,
+    "MUC": 250,
+    "MUS": 250,
+    "NORM": 250,
+    "STR": 250,
+    "TUM": 250
+  },
+  "rob_by_perturbation": {
+    "brightness_contrast": 563,
+    "gaussian_blur": 562,
+    "gaussian_noise": 562,
+    "jpeg": 563
+  },
+  "observed_shapes": [
+    [
+      224,
+      224,
+      3
+    ]
+  ],
+  "sample_color_quality_by_class": {
+    "ADI": {
+      "mean_r": 234.9,
+      "mean_g": 228.9,
+      "mean_b": 234.2,
+      "mean_std_rgb": 21.1,
+      "median_laplacian_var": 156.0
+    },
+    "BACK": {
+      "mean_r": 239.3,
+      "mean_g": 239.0,
+      "mean_b": 239.3,
+      "mean_std_rgb": 4.4,
+      "median_laplacian_var": 2.8
+    },
+    "DEB": {
+      "mean_r": 181.8,
+      "mean_g": 108.9,
+      "mean_b": 151.0,
+      "mean_std_rgb": 34.2,
+      "median_laplacian_var": 907.1
+    },
+    "LYM": {
+      "mean_r": 111.2,
+      "mean_g": 74.3,
+      "mean_b": 111.6,
+      "mean_std_rgb": 55.1,
+      "median_laplacian_var": 875.9
+    },
+    "MUC": {
+      "mean_r": 197.6,
+      "mean_g": 166.6,
+      "mean_b": 196.7,
+      "mean_std_rgb": 33.0,
+      "median_laplacian_var": 431.7
+    },
+    "MUS": {
+      "mean_r": 202.7,
+      "mean_g": 137.2,
+      "mean_b": 178.1,
+      "mean_std_rgb": 32.3,
+      "median_laplacian_var": 685.3
+    },
+    "NORM": {
+      "mean_r": 161.0,
+      "mean_g": 119.6,
+      "mean_b": 157.9,
+      "mean_std_rgb": 44.0,
+      "median_laplacian_var": 911.2
+    },
+    "STR": {
+      "mean_r": 197.5,
+      "mean_g": 143.5,
+      "mean_b": 179.1,
+      "mean_std_rgb": 31.8,
+      "median_laplacian_var": 842.9
+    },
+    "TUM": {
+      "mean_r": 166.2,
+      "mean_g": 123.0,
+      "mean_b": 166.4,
+      "mean_std_rgb": 41.4,
+      "median_laplacian_var": 1263.1
+    }
+  }
+}
