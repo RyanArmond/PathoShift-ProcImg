@@ -8,8 +8,6 @@ outputs/aux/
 outputs/predictions_validation.csv
 outputs/predictions_robustness.csv
 outputs/*.joblib
-relatorio/relatorio_pathoshift.html
-relatorio/relatorio_pathoshift.pdf
 
 # Python e ambientes virtuais
 __pycache__/

@@ -4,6 +4,9 @@ Pipeline leve, reproduzível e **100% executável em CPU** (sem GPU e sem servi�
 
 > **Aviso:** Trabalho estritamente acadêmico sobre dados públicos e anonimizados. Não possui finalidade clínica, diagnóstica ou médica.
 
+**Repositório GitHub:** https://github.com/RyanArmond/PathoShift-ProcImg.git
+**Link do Drive:** https://drive.google.com/drive/folders/12ToljZZ73FIbTNjaGqC4fq-dKkIeTVEI?usp=drive_link
+
 ---
 
 ## 1. Estrutura do Projeto
@@ -22,8 +25,6 @@ Pipeline leve, reproduzível e **100% executável em CPU** (sem GPU e sem servi�
 │   ├── features.py                # Extrator de 87 descritores (cor, Sobel, Laplaciano, LBP)
 │   ├── pipeline.py                # Treino, ablação controlada, robustez e exportação CSV
 │   └── analysis.py                # EDA e geração das 6 figuras do relatório
-├── relatorio/
-│   └── build_report.py            # Script opcional para recompilar HTML -> PDF via Edge
 └── outputs/
     ├── metrics_summary.json       # Métricas completas, tempos e hardware
     ├── eda_summary.json           # Estatísticas exploratórias
